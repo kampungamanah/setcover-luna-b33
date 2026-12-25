@@ -1,4 +1,4 @@
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-6c5ce7)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918) [![repo](https://img.shields.io/badge/github-setcover--luna--b33-24292e)](https://github.com/kampungamanah/setcover-luna-b33)
+[![make.fun](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918) [![rank](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/kampungamanah/setcover-luna-b33/rank.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918) [![reward](https://make.fun/badge/u-luna-dev-exact-set-cover-benchmark-python-1efc1918/kampungamanah/setcover-luna-b33/reward.svg)](https://make.fun/bounty/u-luna-dev-exact-set-cover-benchmark-python-1efc1918)
 
 # Exact Set Cover (batch, Python stdlib)
 
